@@ -1,0 +1,24 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-16T11:18:53.077Z",
+  "summary": "REQ-13 and REQ-14 appear implemented: the main landing heading text is set to \"AMAN RAJ\" in the centered <h1>, and the HTML document title is updated to an English title that includes \"AMAN RAJ\" while keeping Montserrat and Poppins Google Fonts loaded. However, the diff indicates unrequested changes to social button label text, which violates the stated non-goal/constraints about keeping social button labels unchanged.",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "Changed the social button label text from the originally specified simple platform labels (e.g., \"YouTube\", \"Instagram\", \"Facebook\") to marketing phrases (\"Watch My Videos\", \"Follow Me\", \"Connect on Facebook\").",
+      "reason": "The BuildRequest explicitly lists as a non-goal/constraint: \"Change social button labels\". The diff shows different button text being rendered.",
+      "evidence": [
+        "frontend/src/App.tsx",
+        "project_state.json (truncated)"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "project_state.json"
+  ]
+}

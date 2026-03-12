@@ -1,0 +1,39 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Update landing page name text and document title to AMAN RAJ",
+  "requirements": [
+    {
+      "id": "REQ-13",
+      "summary": "Replace the landing page centered main heading text with exactly \"AMAN RAJ\" while preserving existing typography, centered layout, and bounce-in animation behavior.",
+      "acceptanceCriteria": [
+        "The only visible main heading text rendered in the center is exactly: AMAN RAJ",
+        "The heading still uses a bold Montserrat font in white",
+        "The heading still uses the existing bounce-in entrance animation on initial page load",
+        "No regressions to button layout, animations, hover effects, or links"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Update the landing page <h1> content from the current Hindi text to exactly \"AMAN RAJ\" without altering the existing element structure, className (main-heading), layout wrappers, or any button/link markup to preserve current styling and animations."
+        }
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "summary": "Update the HTML document title to English and include \"AMAN RAJ\" while keeping existing Google Fonts unchanged.",
+      "acceptanceCriteria": [
+        "Browser tab title is in English and includes \"AMAN RAJ\"",
+        "No changes are made to the loaded Google Fonts for Montserrat and Poppins"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Replace the current Hindi <title> with an English title that includes \"AMAN RAJ\", leaving the existing Google Fonts <link> tags for Montserrat and Poppins unchanged."
+        }
+      ]
+    }
+  ]
+}

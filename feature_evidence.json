@@ -1,0 +1,41 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-landing-page-main-heading-text-to-exactly-aman-raj-replacing-the-current-hindi-name-while-keeping-the-existing-centered-layout-bold-white-montserrat-typography-and-the-existing-bounce-in-animation-timing-behavior",
+      "featureTitle": "Update the landing page main heading text to exactly \"AMAN RAJ\" (replacing the current Hindi name) while keeping the existing centered layout, bold white Montserrat typography, and the existing bounce-in animation timing/behavior.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-the-html-document-title-to-use-english-and-reflect-the-updated-name-aman-raj-replacing-the-current-hindi-title",
+      "featureTitle": "Update the HTML document title to use English and reflect the updated name \"AMAN RAJ\" (replacing the current Hindi title).",
+      "files": [
+        "frontend/index.html"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-14"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

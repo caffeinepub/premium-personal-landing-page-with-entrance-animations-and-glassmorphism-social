@@ -1,0 +1,14 @@
+{
+  "backend/main.mo": "Empty Motoko canister actor with no methods.",
+  "feature_evidence.json": "Feature evidence report listing two UI text‑update features and associated files, components, and test IDs.",
+  "frontend-file-summaries.txt": "Prewritten summaries describing the main landing page component, its stylesheet, and HTML entry file.",
+  "frontend/index.css": "Tailwind base variable definitions for light/dark themes and global styles for background, layout, and page structure.",
+  "frontend/index.html": "HTML entry file setting the title to AMAN RAJ and loading Google Fonts plus the main React script.",
+  "frontend/src/App.tsx": "Landing page component rendering the AMAN RAJ heading and three animated social media buttons.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and manages an authenticated or anonymous backend actor using react‑query.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Internet Identity auth context and provider handling login, stored identity loading, and status tracking.",
+  "frontend/src/index.css": "Full site styling including navy background, bounce‑in heading, animated social buttons, and Tailwind variable setup.",
+  "frontend/src/main.tsx": "App entry point mounting React with InternetIdentityProvider and react‑query client.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending theme colors from CSS variables and enabling typography, container queries, and animations.",
+  "project_state.json": "Defines the project’s current UI/animation requirements for a personal landing page, including styling, animations, fonts, and social button behaviors. Also lists implemented features, architectural notes, and versioned project metadata."
+}

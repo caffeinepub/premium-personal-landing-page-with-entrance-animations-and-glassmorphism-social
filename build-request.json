@@ -1,0 +1,66 @@
+{
+  "kind": "build_request",
+  "title": "Update landing page name text to AMAN RAJ (heading + document title)",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-13",
+      "text": "Update the landing page main heading text to exactly \"AMAN RAJ\" (replacing the current Hindi name) while keeping the existing centered layout, bold white Montserrat typography, and the existing bounce-in animation timing/behavior.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "The name 'AMAN RAJ' must appear with a 'Bounce-In' effect at the center of the page using a bold 'Montserrat' white font."
+        ]
+      },
+      "acceptanceCriteria": [
+        "The only visible main heading text rendered in the center is exactly: AMAN RAJ",
+        "The heading still uses a bold Montserrat font in white",
+        "The heading still uses the existing bounce-in entrance animation on initial page load",
+        "No regressions to button layout, animations, hover effects, or links"
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "text": "Update the HTML document title to use English and reflect the updated name \"AMAN RAJ\" (replacing the current Hindi title).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Use English for any user-facing text in the build request."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Browser tab title is in English and includes \"AMAN RAJ\"",
+        "No changes are made to the loaded Google Fonts for Montserrat and Poppins"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit any files under frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, or frontend/src/components/ui.",
+    "Keep the existing single-page centered layout, full-screen fade-in, brand-colored buttons, and external link behavior unchanged except where explicitly required."
+  ],
+  "nonGoals": [
+    "Add a contact section, footer, or additional page sections",
+    "Change social button labels, colors, URLs, hover effects, or staggered entrance animations",
+    "Add backend functionality (the backend actor should remain unchanged)"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

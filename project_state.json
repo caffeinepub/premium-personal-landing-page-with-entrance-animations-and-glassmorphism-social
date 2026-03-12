@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "Premium single-page personal landing page with smooth full-screen fade-in, centered bold Montserrat white name text (\"AMAN RAJ\") with bounce-in effect, elegant navy-blue background, three large brand-colored social buttons with staggered slide-in entrance, Poppins button typography, per-button color glow + 1.1x hover scale, mobile-responsive centered layout, and external links opening in new tabs.",
+  "architectural_notes": [
+    "Use Montserrat (bold) for the main name text and Poppins for all button labels.",
+    "Buttons should use brand-specific colors (including Instagram-style gradient) and apply hover glow matching each button’s own color."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-page-personal-landing-ui-with-a-full-viewport-vibrant-blue-to-purple-gradient-background-and-a-centered-content-column",
+      "title": "Create a single-page personal landing UI with a full-viewport vibrant blue-to-purple gradient background and a centered content column.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-page-load-entrance-animation-for-the-entire-central-content-zoom-in-fade-in-starting-immediately-when-the-page-loads",
+      "title": "Implement a page-load entrance animation for the entire central content: Zoom-In + Fade-In starting immediately when the page loads.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-the-main-heading-text-exactly-as-aman-raj-centered-using-a-bold-montserrat-font-in-white-with-a-reveal-from-bottom-animation-slide-up-into-view-that-starts-after-a-0-5s-delay",
+      "title": "Render the main heading text exactly as \"AMAN RAJ\" centered, using a bold Montserrat font in white, with a 'Reveal from Bottom' animation (slide up into view) that starts after a 0.5s delay.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-three-glassmorphism-style-social-buttons-below-the-heading-labeled-youtube-instagram-and-facebook-with-staggered-entrance-animations-and-specified-timing-directions-youtube-slides-in-from-left-after-1-0s-instagram-slides-in-from-right-after-1-3s-facebook-fades-in-from-bottom-after-1-6s",
+      "title": "Add three glassmorphism-style social buttons below the heading labeled \"YouTube\", \"Instagram\", and \"Facebook\" with staggered entrance animations and specified timing/directions: YouTube slides in from left after 1.0s; Instagram slides in from right after 1.3s; Facebook fades in from bottom after 1.6s.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-wire-the-buttons-to-open-the-provided-external-links-in-a-new-tab-with-safe-rel-attributes",
+      "title": "Wire the buttons to open the provided external links in a new tab with safe rel attributes.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-interactive-hover-effects-on-all-three-buttons-scale-up-by-10-and-add-a-subtle-glow-while-hovered-focused-with-smooth-transitions",
+      "title": "Implement interactive hover effects on all three buttons: scale up by 10% and add a subtle glow while hovered/focused, with smooth transitions.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-current-blue-to-purple-gradient-background-with-a-dark-elegant-navy-blue-full-viewport-background-while-keeping-the-layout-perfectly-centered-both-vertically-and-horizontally-across-desktop-and-mobile",
+      "title": "Replace the current blue-to-purple gradient background with a dark, elegant navy-blue full-viewport background while keeping the layout perfectly centered (both vertically and horizontally) across desktop and mobile.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-page-opening-animation-so-the-entire-screen-full-page-container-performs-a-smooth-fade-in-on-initial-load-no-zoom-in-requirement",
+      "title": "Update the page opening animation so the entire screen (full-page container) performs a smooth fade-in on initial load (no zoom-in requirement).",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-change-the-main-heading-text-to-exactly-and-animate-it-with-a-bounce-in-effect-at-the-center-of-the-page-using-bold-montserrat-in-white",
+      "title": "Change the main heading text to exactly \"कट्टर राज बरमन\" and animate it with a bounce-in effect at the center of the page, using bold Montserrat in white.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-three-social-buttons-to-be-large-premium-styled-and-brand-colored-with-staggered-slide-in-entrance-animations-each-button-slides-in-one-by-one-and-the-following-labels-urls-opening-in-a-new-tab-with-safe-rel-attributes-youtube-ff0000-labeled-watch-my-videos-linking-to-https-youtube-com-amanreact77-si-kkaxyrdhgqw7ezvh-instagram-using-a-purple-pink-orange-gradient-labeled-follow-me-linking-to-https-www-instagram-com-ar-raj79-igsh-mngzatzrc28yn3pq-facebook-1877f2-labeled-connect-on-facebook-linking-to-https-www-facebook-com-share-1ah1uyzyms",
+      "title": "Update the three social buttons to be large, premium-styled, and brand-colored, with staggered slide-in entrance animations (each button slides in; one-by-one) and the following labels + URLs opening in a new tab with safe rel attributes: YouTube (#FF0000) labeled \"Watch My Videos\" linking to https://youtube.com/@amanreact77?si=kKAXyrdhgQw7eZvh; Instagram using a purple-pink-orange gradient labeled \"Follow Me\" linking to https://www.instagram.com/ar_raj79?igsh=MngzaTZrc28yN3pq; Facebook (#1877F2) labeled \"Connect on Facebook\" linking to https://www.facebook.com/share/1Ah1uYzyMs/.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-set-all-social-button-text-typography-to-use-the-poppins-font-clean-modern-look-while-keeping-the-heading-in-montserrat",
+      "title": "Set all social button text typography to use the Poppins font (clean modern look) while keeping the heading in Montserrat.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-hover-focus-interaction-so-each-button-scales-up-to-1-1x-and-glows-using-its-own-brand-color-youtube-red-instagram-gradient-hues-facebook-blue-with-smooth-transitions-and-accessible-focus-visible-styling",
+      "title": "Update hover/focus interaction so each button scales up to 1.1x and glows using its own brand color (YouTube red, Instagram gradient hues, Facebook blue), with smooth transitions and accessible focus-visible styling.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-landing-page-main-heading-text-to-exactly-aman-raj-replacing-the-current-hindi-name-while-keeping-the-existing-centered-layout-bold-white-montserrat-typography-and-the-existing-bounce-in-animation-timing-behavior",
+      "title": "Update the landing page main heading text to exactly \"AMAN RAJ\" (replacing the current Hindi name) while keeping the existing centered layout, bold white Montserrat typography, and the existing bounce-in animation timing/behavior.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-html-document-title-to-use-english-and-reflect-the-updated-name-aman-raj-replacing-the-current-hindi-title",
+      "title": "Update the HTML document title to use English and reflect the updated name \"AMAN RAJ\" (replacing the current Hindi title).",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-2",
+      "summary": "Update landing page spec: dark navy-blue background; full-screen fade-in on load; centered bold Montserrat white name text \"कट्टर राज बरमन\" with bounce-in; three large staggered slide-in brand-colored buttons (YouTube #FF0000 label 'Watch My Videos' -> https://youtube.com/@amanreact77?si=kKAXyrdhgQw7eZvh; Instagram purple-pink-orange gradient label 'Follow Me' -> https://www.instagram.com/ar_raj79?igsh=MngzaTZrc28yN3pq; Facebook #1877F2 label 'Connect on Facebook' -> https://www.facebook.com/share/1Ah1uYzyMs/); Poppins for button text; hover glow in each button’s color + scale to 1.1; open links in new tab; centered and mobile-responsive layout.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Update landing page spec to use main name text exactly \"AMAN RAJ\" (replacing \"कट्टर राज बरमन\"), centered in bold Montserrat white with bounce-in effect; keep full-screen fade-in on load; navy-blue background; three large brand-colored staggered slide-in buttons (YouTube #FF0000 'Watch My Videos' -> https://youtube.com/@amanreact77?si=kKAXyrdhgQw7eZvh; Instagram purple-pink-orange gradient 'Follow Me' -> https://www.instagram.com/ar_raj79?igsh=MngzaTZrc28yN3pq; Facebook #1877F2 'Connect on Facebook' -> https://www.facebook.com/share/1Ah1uYzyMs/); Poppins for button text; hover glow using each button’s own color + scale to 1.1x; open links in new tab; perfectly centered mobile-responsive layout.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "projectName": "Premium personal landing page with brand-colored social buttons and opening animations",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

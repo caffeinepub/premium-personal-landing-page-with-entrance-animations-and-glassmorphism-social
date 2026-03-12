@@ -1,0 +1,5 @@
+{
+  "frontend/src/App.tsx": "Single-page landing component featuring centered \"AMAN RAJ\" heading with bounce-in animation and three brand-colored social buttons (YouTube red, Instagram gradient, Facebook blue) with staggered slide-in entrance animations on a navy background.",
+  "frontend/src/index.css": "Complete stylesheet with Montserrat (heading) and Poppins (buttons) typography, navy-blue background, full-page fade-in animation, heading bounce-in animation, three large premium social buttons with brand-specific colors and staggered slide-in animations (left, right, bottom), plus hover/focus interactions with 1.1x scale and brand-matching glows.",
+  "frontend/index.html": "HTML entry point with updated English title \"AMAN RAJ - Premium Personal Landing\" and Google Fonts links for both Montserrat (heading) and Poppins (buttons) with preconnect optimization."
+}
